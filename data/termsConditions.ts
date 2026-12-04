@@ -11,7 +11,7 @@ export const termsConditionsMeta = {
   lastUpdated: "December 2023",
   introParagraphs: [
     "Please read these Terms and Conditions carefully before using this Website.",
-    "The Website and its Content is owned by Carjer, LLC dba DeskTeam360 (“Company”, “we”, or “us”). The term “you” refers to the user or viewer of deskteam360.com (“Website”).",
+    "The Website and its Content is owned by DeskTeam360 LLC (“Company”, “we”, or “us”). The term “you” refers to the user or viewer of deskteam360.com (“Website”).",
   ],
 };
 
