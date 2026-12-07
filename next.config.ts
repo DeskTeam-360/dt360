@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { bookingRedirects } from "@/lib/seo/booking-redirects";
 import { fixReportRedirects } from "@/lib/seo/fix-report-redirects";
 import { legacyPathRedirects } from "@/lib/seo/legacy-path-redirects";
 import { portalPageFallbackRedirects } from "@/lib/seo/portal-page-redirects";
@@ -149,12 +150,9 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
 
-      // --- GSC P3 / issue 102 — P6 form/booking legacy → /book-a-call ---
-      {
-        source: "/strategy-30-minute-call-with-jeremy",
-        destination: "/book-a-call",
-        permanent: true,
-      },
+      // Old WordPress booking links → /book-a-call
+      ...bookingRedirects(),
+
       // Special Ed Resource legacy slug → case study
       {
         source:
